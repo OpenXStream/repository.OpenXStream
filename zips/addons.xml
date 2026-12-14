@@ -1,9 +1,10 @@
-<addons><addon id="plugin.video.xstream" name="xStream" version="2026.10.06" provider-name="Modded by Akisame">
+<addons><addon id="plugin.video.xstream-nightly" name="xStream-nightly" version="2026.11.06~nightly" provider-name="Modded by Akisame">
 	<requires>
-		<import addon="xbmc.python" version="3.0.0" />
+		<import addon="xbmc.addon" version="21.0.0" />
+		<import addon="xbmc.python" version="3.0.1" />
 		<import addon="script.module.requests" />
 		<import addon="script.module.resolveurl" />
-		<import addon="script.module.pyaes" />
+		<import addon="inputstream.adaptive" />
 	</requires>
 	<extension point="xbmc.python.pluginsource" library="default.py">
 		<provides>video</provides>
@@ -26,6 +27,41 @@
 			<clearlogo>resources/clearlogo.png</clearlogo>
 		</assets>
 	</extension>
+</addon><addon id="plugin.video.xvault-nightly" version="2026.11.01.1~nightly" name="[B]xVAULT[/B]-nightly" provider-name="xVAULT">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="script.module.requests" optional="true" />
+        <import addon="script.module.download-m3u8" optional="true" />
+        <import addon="script.module.six" optional="true" />
+        <import addon="script.module.pyaes" optional="true" />
+        <import addon="script.module.pyqrcode" optional="true" />
+        <import addon="script.module.infotagger" optional="true" />
+        <import addon="script.module.resolveurl" version="5.1.100" optional="true" />
+        <import addon="inputstream.adaptive" optional="true" />
+        <import addon="inputstream.ffmpegdirect" optional="true" />
+        <import addon="inputstream.rtmp" optional="true" />
+        <import addon="plugin.video.youtube" optional="true" />
+        <import addon="visualization.xvault" optional="true" />
+        
+        <import addon="script.module.pydevd" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>audio video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="startup" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="de_DE">Filme, Serien, LiveTV und Radio durchsuchen und wiedergeben</summary>
+        <summary lang="en_GB">Browse and play movies, TV shows, live TV and radio</summary>
+        <description lang="de_DE">xVAULT ist ein Kodi-Add-on zum Suchen, Verwalten und Wiedergeben von Filmen, Serien, LiveTV und deutschen Radiosendern mit Quellenwahl, Favoriten, Wiedergabestatus und optionaler Synchronisation. Die offizielle Repository- und Updateadresse ist https://xvault.repowork.de/. Support kann nur f&#252;r Installationen aus dem offiziellen xVAULT-Repository geleistet werden; Pakete aus fremden Repositories, Reuploads oder ver&#228;nderte Versionen lassen sich nicht zuverl&#228;ssig pr&#252;fen.</description>
+        <description lang="en_GB">xVAULT is a Kodi add-on for browsing and playing movies, TV shows, live TV and German radio stations with source selection, favorites, watched status and optional synchronization. The official repository and update address is https://xvault.repowork.de/. Support is available only for installations from the official xVAULT repository; packages from third-party repositories, reuploads or modified builds cannot be verified reliably.</description>
+        <website>https://xvault.repowork.de/</website>
+        <platform>all</platform>
+        <assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.png</fanart>
+			<banner>resources/media/banner.png</banner>
+		</assets>
+    </extension>
 </addon><addon id="plugin.video.xship" version="2026.03.01" name="xShip" provider-name="openxstream">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
@@ -78,13 +114,12 @@
 			<banner>resources/media/banner.png</banner>
 		</assets>
     </extension>
-</addon><addon id="plugin.video.xstream-nightly" name="xStream-nightly" version="2026.11.06~nightly" provider-name="Modded by Akisame">
+</addon><addon id="plugin.video.xstream" name="xStream" version="2026.10.06" provider-name="Modded by Akisame">
 	<requires>
-		<import addon="xbmc.addon" version="21.0.0" />
-		<import addon="xbmc.python" version="3.0.1" />
+		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
 		<import addon="script.module.resolveurl" />
-		<import addon="inputstream.adaptive" />
+		<import addon="script.module.pyaes" />
 	</requires>
 	<extension point="xbmc.python.pluginsource" library="default.py">
 		<provides>video</provides>
@@ -134,41 +169,6 @@
         <description lang="de_DE">xVAULT ist ein Kodi-Video-Add-on zum Suchen, Verwalten und Wiedergeben von Filmen, Serien und LiveTV mit Quellenwahl, Favoriten, Wiedergabestatus und optionaler Synchronisation. Die offizielle Repository- und Updateadresse ist http://xvault.ddnss.de/. Support kann nur f&#252;r Installationen aus dem offiziellen xVAULT-Repository geleistet werden; Pakete aus fremden Repositories, Reuploads oder ver&#228;nderte Versionen lassen sich nicht zuverl&#228;ssig pr&#252;fen.</description>
         <description lang="en_GB">xVAULT is a Kodi video add-on for browsing and playing movies, TV shows and live TV with source selection, favorites, watched status and optional synchronization. The official repository and update address is http://xvault.ddnss.de/. Support is available only for installations from the official xVAULT repository; packages from third-party repositories, reuploads or modified builds cannot be verified reliably.</description>
         <website>http://xvault.ddnss.de/</website>
-        <platform>all</platform>
-        <assets>
-			<icon>resources/icon.png</icon>
-			<fanart>resources/fanart.png</fanart>
-			<banner>resources/media/banner.png</banner>
-		</assets>
-    </extension>
-</addon><addon id="plugin.video.xvault-nightly" version="2026.11.01.1~nightly" name="[B]xVAULT[/B]-nightly" provider-name="xVAULT">
-    <requires>
-        <import addon="xbmc.python" version="3.0.0" />
-        <import addon="script.module.requests" optional="true" />
-        <import addon="script.module.download-m3u8" optional="true" />
-        <import addon="script.module.six" optional="true" />
-        <import addon="script.module.pyaes" optional="true" />
-        <import addon="script.module.pyqrcode" optional="true" />
-        <import addon="script.module.infotagger" optional="true" />
-        <import addon="script.module.resolveurl" version="5.1.100" optional="true" />
-        <import addon="inputstream.adaptive" optional="true" />
-        <import addon="inputstream.ffmpegdirect" optional="true" />
-        <import addon="inputstream.rtmp" optional="true" />
-        <import addon="plugin.video.youtube" optional="true" />
-        <import addon="visualization.xvault" optional="true" />
-        
-        <import addon="script.module.pydevd" optional="true" />
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-        <provides>audio video</provides>
-    </extension>
-    <extension point="xbmc.service" library="service.py" start="startup" />
-    <extension point="xbmc.addon.metadata">
-        <summary lang="de_DE">Filme, Serien, LiveTV und Radio durchsuchen und wiedergeben</summary>
-        <summary lang="en_GB">Browse and play movies, TV shows, live TV and radio</summary>
-        <description lang="de_DE">xVAULT ist ein Kodi-Add-on zum Suchen, Verwalten und Wiedergeben von Filmen, Serien, LiveTV und deutschen Radiosendern mit Quellenwahl, Favoriten, Wiedergabestatus und optionaler Synchronisation. Die offizielle Repository- und Updateadresse ist https://xvault.repowork.de/. Support kann nur f&#252;r Installationen aus dem offiziellen xVAULT-Repository geleistet werden; Pakete aus fremden Repositories, Reuploads oder ver&#228;nderte Versionen lassen sich nicht zuverl&#228;ssig pr&#252;fen.</description>
-        <description lang="en_GB">xVAULT is a Kodi add-on for browsing and playing movies, TV shows, live TV and German radio stations with source selection, favorites, watched status and optional synchronization. The official repository and update address is https://xvault.repowork.de/. Support is available only for installations from the official xVAULT repository; packages from third-party repositories, reuploads or modified builds cannot be verified reliably.</description>
-        <website>https://xvault.repowork.de/</website>
         <platform>all</platform>
         <assets>
 			<icon>resources/icon.png</icon>
