@@ -1,4 +1,4 @@
-<addon id="plugin.video.xvault-nightly" version="2026.11.01.1~nightly" name="[B]xVAULT[/B]-nightly" provider-name="xVAULT">
+<addon id="plugin.video.xvault-nightly" version="2026.12.07.1~nightly" name="[B]xVAULT[/B]-nightly" provider-name="xVAULT">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" optional="true" />
