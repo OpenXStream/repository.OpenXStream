@@ -28,8 +28,16 @@ jobs:
     with:
       addon_repo: "plugin.video.xvault"
       addon_branch: "main"
-  xStreamNightly:
+  xOpenStreamMain:
     needs: xVaultMain
+    permissions:
+      contents: write
+    uses: ./.github/workflows/BuildKodiAddon.yml
+    with:
+      addon_repo: "plugin.video.xOpenStream"
+      addon_branch: "main" 
+  xStreamNightly:
+    needs: xOpenStreamMain
     permissions:
       contents: write
     uses: ./.github/workflows/BuildKodiAddon.yml
@@ -51,4 +59,12 @@ jobs:
     uses: ./.github/workflows/BuildKodiAddon.yml
     with:
       addon_repo: "plugin.video.xvault"
+      addon_branch: "nightly"
+  xOpenStreamNightly:
+    needs: xVaultNightly
+    permissions:
+      contents: write
+    uses: ./.github/workflows/BuildKodiAddon.yml
+    with:
+      addon_repo: "plugin.video.xOpenStream"
       addon_branch: "nightly"
